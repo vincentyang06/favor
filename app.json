@@ -24,6 +24,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "fc5d9b26-3d34-45dc-b496-1a91e250c4bb"
+      }
+    },
+    "owner": "vincentyang"
   }
 }
